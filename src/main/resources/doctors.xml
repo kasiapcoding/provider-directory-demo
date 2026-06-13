@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<doctors>
+    <doctor>
+        <firstName>Sarah</firstName>
+        <lastName>Chen</lastName>
+        <age>42</age>
+        <specialization>Cardiology</specialization>
+        <locations>
+            <location>Baltimore</location>
+            <location>Annapolis</location>
+        </locations>
+    </doctor>
+    <doctor>
+        <firstName>Raj</firstName>
+        <lastName>Patel</lastName>
+        <age>38</age>
+        <specialization>Pediatrics</specialization>
+        <locations>
+            <location>Catonsville</location>
+        </locations>
+    </doctor>
+    <doctor>
+        <firstName>Maria</firstName>
+        <lastName>Gonzalez</lastName>
+        <age>55</age>
+        <specialization>Cardiology</specialization>
+        <locations>
+            <location>Towson</location>
+            <location>Baltimore</location>
+            <location>Columbia</location>
+        </locations>
+    </doctor>
+    <doctor>
+        <firstName>David</firstName>
+        <lastName>Okafor</lastName>
+        <age>47</age>
+        <specialization>Orthopedics</specialization>
+        <locations>
+            <location>Woodlawn</location>
+        </locations>
+    </doctor>
+</doctors>
